@@ -1,0 +1,2 @@
+#define DataDecoder_VERSION_MAJOR @DataDecoder_VERSION_MAJOR@
+#define DataDecoder_VERSION_MINOR @DataDecoder_VERSION_MINOR@
